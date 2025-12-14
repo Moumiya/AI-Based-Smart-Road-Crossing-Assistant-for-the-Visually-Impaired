@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Road Crossing Assistant</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Smart Road Crossing Assistant</h1>
+            <p class="status" id="connectionStatus">Camera Status: Connecting...</p>
+        </header>
+        
+        <main>
+            <div class="video-container">
+                <div id="videoFeed">
+                    <!-- Video feed will be displayed here -->
+                </div>
+                <div class="signal-status" id="signalStatus">
+                    No Signal Detected
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="btn">Start Assistant</button>
+                <button id="stopBtn" class="btn">Stop Assistant</button>
+            </div>
+
+            <div class="info-panel">
+                <h2>Last Announcement</h2>
+                <p id="lastAnnouncement">Waiting for signal...</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Press 'Q' to quit the application</p>
+        </footer>
+    </div>
+
+    <script src="../static/js/script.js"></script>
+</body>
+</html>

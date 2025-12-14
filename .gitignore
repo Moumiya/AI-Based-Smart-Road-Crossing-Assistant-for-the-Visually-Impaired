@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+env/
+venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Flask / SocketIO
+instance/
+.flaskenv
+.env
+
+# Jupyter / VSCode
+.ipynb_checkpoints/
+.vscode/
+
+# OS / IDE
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+
+# Images/videos generated
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
